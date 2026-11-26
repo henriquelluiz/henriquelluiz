@@ -1,20 +1,33 @@
+# Hi, I'm Henrique 👋
 
-## About Me:
-Software developer with professional front-end experience and a broad technical background, working with JavaScript, TypeScript, HTML, CSS, and Vite to build internal web solutions in a banking environment. I independently designed and developed a banking litigation system that grew in adoption and is now being taken over by the bank’s analyst team, as well as by its partner technology companies.
+I'm a software developer with two years of professional experience in the banking sector, currently focused on **back-end engineering with Java, Spring Boot, and AWS**.
 
-I have a strong front-end foundation, the ability to learn new frameworks quickly, and practical experience building organized, maintainable, and production-oriented web applications. I have also been studying and practicing back-end development since 2021, focusing on Java, Spring Framework, Kotlin, Ktor, SQL, and PostgreSQL, while also being familiar with Linux, Docker, Podman, and modern development environments.
+## About Me
 
-I am currently deepening my studies in software architecture, Java specifications, messaging, service integration, and distributed systems, aiming to keep evolving technically in order to design and implement increasingly robust, scalable, and well-structured solutions.
+During my internship at **Banestes (Banco do Estado do Espírito Santo)**, I designed and developed an internal case management system to modernize workflows involving asset recovery processes.
 
-## Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/heenluiz) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/henriqueluizz) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:heenluy@gmail.com) 
+The application replaced manual, email-based workflows with a centralized platform for document management, process tracking, access control, notifications, and reporting.
 
-# Tech Stack:
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Kotlin](https://img.shields.io/badge/kotlin-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white) ![Spring](https://img.shields.io/badge/Spring-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
-![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![Vue.js](https://img.shields.io/badge/vue.js-%2335495e.svg?style=for-the-badge&logo=vuedotjs&logoColor=%234FC08D)
-![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Fedora](https://img.shields.io/badge/Fedora-51A2DA?style=for-the-badge&logo=fedora&logoColor=white)
+The system has supported **150+ bank branches**, handled **3,800+ cases**, managed **2,000+ document folders**, and facilitated **6,000+ communications**.
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+I built the application using JavaScript, TypeScript, and Google Workspace APIs, applying layered architecture, caching, concurrency control, and integration patterns.
+
+## Tech Stack
+
+- **Back-end:** Java, Spring Boot, Spring Security, REST APIs, TypeScript
+- **Databases & Cache:** PostgreSQL, Redis
+- **Testing:** JUnit, Mockito, Testcontainers
+- **Cloud & DevOps:** AWS, Docker, Podman, Gradle, Git
+- **Front-end:** JavaScript, HTML, CSS, Tailwind CSS
+
+## What I'm Working On
+
+- **StockFlow:** A Spring Boot application for inventory management, reservations, and replenishment, with an emphasis on business rules, transactional consistency, concurrency, security, and automated testing.
+- **AWS:** Preparing for the AWS Certified Developer – Associate (DVA-C03) exam, with hands-on learning focused on cloud services, security, deployment, and CI/CD.
+- **Software Engineering:** Deepening my understanding of system design, scalability, reliability, and maintainable application architecture.
+
+## Career Focus
+
+I'm interested in **back-end and full-stack software engineering opportunities**, particularly those involving Java, Spring Boot, AWS, and the development of reliable, scalable systems.
+
+I enjoy solving real-world problems, understanding architectural trade-offs, and building software that delivers measurable value.
